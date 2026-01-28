@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "quemado": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
